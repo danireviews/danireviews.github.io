@@ -1,0 +1,119 @@
+:root {
+  --bg: #f7f9fc;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --accent: #0f766e;
+  --accent-dark: #115e59;
+  --border: #e2e8f0;
+  --warn-bg: #fef3c7;
+  --warn-ink: #92400e;
+  --ok-bg: #dcfce7;
+  --ok-ink: #166534;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+.disclosure-bar {
+  background: #0f172a;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 0.5rem 1rem;
+}
+header.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+  color: #fff;
+  padding: 3rem 1.25rem 2.5rem;
+}
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 1rem; }
+.nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.brand { font-weight: 800; font-size: 1.1rem; color: #fff; text-decoration: none; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+.nav-links a { color: #ccfbf1; text-decoration: none; font-size: 0.92rem; }
+.nav-links a:hover { text-decoration: underline; }
+h1 { margin: 0 0 0.75rem; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.2; }
+.subtitle { color: #e2e8f0; max-width: 720px; margin: 0; font-size: 1.08rem; }
+main { padding: 2rem 0 3.5rem; }
+section { margin-bottom: 2.5rem; }
+h2 { font-size: 1.55rem; margin: 0 0 1rem; color: var(--ink); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+}
+label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; }
+input[type="number"], select {
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.98rem;
+}
+.checks { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
+.checks label { flex-direction: row; align-items: center; font-weight: 500; cursor: pointer; }
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.badges { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: #e0f2fe;
+  color: #075985;
+}
+.badge.ok { background: var(--ok-bg); color: var(--ok-ink); }
+.badge.warn { background: var(--warn-bg); color: var(--warn-ink); }
+.product-card h3 { margin: 0; font-size: 1.15rem; }
+.specs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 0.75rem; font-size: 0.88rem; color: var(--muted); }
+.specs strong { color: var(--ink); }
+.warn-list { margin: 0; padding-left: 1.15rem; font-size: 0.86rem; color: var(--warn-ink); }
+.pros-cons { font-size: 0.88rem; color: var(--muted); }
+.pros-cons ul { margin: 0.25rem 0 0.5rem; padding-left: 1.15rem; }
+.cta {
+  margin-top: auto;
+  display: inline-block;
+  text-align: center;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.7rem 1rem;
+  border-radius: 9px;
+}
+.cta:hover { background: var(--accent-dark); }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); font-size: 0.92rem; }
+th, td { padding: 0.75rem 0.85rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: #f1f5f9; font-weight: 700; }
+.table-wrap { overflow-x: auto; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.hub-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem; text-decoration: none; color: var(--ink); }
+.hub-card:hover { border-color: var(--accent); }
+.hub-card strong { display: block; color: var(--accent-dark); margin-bottom: 0.35rem; }
+footer { border-top: 1px solid var(--border); padding: 2rem 1rem; text-align: center; color: var(--muted); font-size: 0.88rem; }

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "sperax-3in1-q1",
+    "name": "Sperax Walking Pad (3-in-1 / Q1 Series)",
+    "badge": "Best Heavy-Duty (320 lb)",
+    "weightCapacityLbs": 320,
+    "motorHp": 2.5,
+    "unfoldedLengthIn": 48.0,
+    "unfoldedWidthIn": 20.8,
+    "deckHeightIn": 4.7,
+    "foldedLengthIn": 48.0,
+    "foldsInHalf": false,
+    "beltLengthIn": 39.8,
+    "beltWidthIn": 16.5,
+    "itemWeightLbs": 47,
+    "maxSpeedMph": 3.8,
+    "inclineAvailable": false,
+    "noiseNote": "Quiet 2.5 HP motor + multi-layer shock-reduction belt",
+    "bestFor": "Heavier walkers up to 320 lbs wanting a strong 2.5 HP motor at a mid-range budget.",
+    "pros": [
+      "Highest verified weight capacity in class (320 lbs)",
+      "Quiet 2.5 HP motor with multi-layer shock-absorbing belt",
+      "Slim 4.5–5.0 in profile slides under most beds and sofas"
+    ],
+    "cons": [
+      "Does not fold in half (flat slab storage only)",
+      "39.8 in belt length can feel tight for brisk strides over 6'1\""
+    ],
+    "searchQuery": "Sperax Walking Pad Under Desk Treadmill 320 lbs"
+  },
+  {
+    "id": "deerrun-q1-urban-mini",
+    "name": "DeerRun Q1 Urban Mini / Classic Pro",
+    "badge": "Slimmest & Quietest (<45 dB)",
+    "weightCapacityLbs": 300,
+    "motorHp": 2.5,
+    "unfoldedLengthIn": 42.5,
+    "unfoldedWidthIn": 20.0,
+    "deckHeightIn": 4.0,
+    "foldedLengthIn": 42.5,
+    "foldsInHalf": false,
+    "beltLengthIn": 39.4,
+    "beltWidthIn": 15.3,
+    "itemWeightLbs": 43,
+    "maxSpeedMph": 3.8,
+    "inclineAvailable": false,
+    "noiseNote": "Brushless low-noise motor rated <45 dB",
+    "bestFor": "Tight apartment furniture clearance (under 4.2 in) and Zoom calls requiring quiet operation.",
+    "pros": [
+      "Ultra-low 3.9–4.1 in deck height clears low-profile sofas",
+      "Brushless 2.5 HP motor rated under 45 dB for work calls",
+      "Lightweight (~43 lbs) with 300 lb weight rating and PitPat app"
+    ],
+    "cons": [
+      "Narrower 15.3 in belt width requires steady centering",
+      "Shorter 39.4 in deck is best suited for casual 1.5–2.5 mph work walks"
+    ],
+    "searchQuery": "DeerRun Walking Pad Q1 Urban Mini Under Desk Treadmill"
+  },
+  {
+    "id": "urevo-2s-incline",
+    "name": "UREVO Under-Desk Walking Pad (2.5 HP / Incline Series)",
+    "badge": "Best All-Rounder & Incline",
+    "weightCapacityLbs": 265,
+    "motorHp": 2.5,
+    "unfoldedLengthIn": 52.0,
+    "unfoldedWidthIn": 24.0,
+    "deckHeightIn": 5.0,
+    "foldedLengthIn": 52.0,
+    "foldsInHalf": false,
+    "beltLengthIn": 42.0,
+    "beltWidthIn": 16.0,
+    "itemWeightLbs": 50,
+    "maxSpeedMph": 4.0,
+    "inclineAvailable": true,
+    "noiseNote": "2.5 HP brushless motor with silicone shock columns",
+    "bestFor": "Daily desk walkers wanting longer 42 in stride comfort and optional 9% incline models.",
+    "pros": [
+      "Generous 42 in belt length suits taller users better than mini pads",
+      "Select UREVO variants offer manual or auto incline up to 9%",
+      "Silicone shock-absorption columns soften apartment floor vibration"
+    ],
+    "cons": [
+      "Wider 24 in outer width needs at least 26 in between standing desk legs",
+      "Standard model caps at 265 lbs (verify heavy-duty variant if heavier)"
+    ],
+    "searchQuery": "UREVO Under Desk Walking Pad Incline 2.5 HP"
+  },
+  {
+    "id": "kingsmith-walkingpad-p1",
+    "name": "KingSmith WalkingPad P1 (180° Foldable)",
+    "badge": "Best Folding Storage & Tall Stride",
+    "weightCapacityLbs": 220,
+    "motorHp": 1.0,
+    "unfoldedLengthIn": 56.5,
+    "unfoldedWidthIn": 21.5,
+    "deckHeightIn": 5.0,
+    "foldedLengthIn": 32.5,
+    "foldsInHalf": true,
+    "beltLengthIn": 47.0,
+    "beltWidthIn": 16.5,
+    "itemWeightLbs": 62,
+    "maxSpeedMph": 3.75,
+    "inclineAvailable": false,
+    "noiseNote": "Ultra-quiet 1 HP motor with foot-sensing auto speed",
+    "bestFor": "Tall walkers (47 in belt) and tiny studio closets needing a true 180-degree fold.",
+    "pros": [
+      "Folds completely in half to 32.5 in length for closet or vertical storage",
+      "Longest 47 in x 16.5 in walking belt accommodates longer strides",
+      "Hands-free foot-sensing speed adjustment plus KS Fit app"
+    ],
+    "cons": [
+      "Strict 220 lb weight capacity and smaller 1 HP motor",
+      "Heavier 62 lb frame and higher price tier than non-folding slabs"
+    ],
+    "searchQuery": "KingSmith WalkingPad P1 Foldable Under Desk Treadmill"
+  }
+]
